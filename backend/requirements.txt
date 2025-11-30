@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+schedule
+python-multipart
+fuzzywuzzy
+python-Levenshtein
+yfinance

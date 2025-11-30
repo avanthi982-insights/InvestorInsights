@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Investor Help</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Investor Help</h1>
+
+        <!-- STOCK AUTOCOMPLETE INPUT -->
+        <div class="input-group">
+            <label>Stock Symbol</label>
+            <input type="text" id="symbol" autocomplete="off" placeholder="Enter NSE stock…" />
+            <ul id="autocomplete-list"></ul>
+        </div>
+
+        <!-- BUY DATE -->
+        <div class="input-group">
+            <label>Buy Date</label>
+            <input type="date" id="buy_date" />
+        </div>
+
+        <!-- QUANTITY -->
+        <div class="input-group">
+            <label>Quantity</label>
+            <input type="number" id="quantity" placeholder="Enter quantity" />
+        </div>
+
+        <button id="portfolioBtn">Get Portfolio Report</button>
+
+        <hr>
+
+        <!-- SUGGESTIONS -->
+        <h2>Goal Planning</h2>
+
+        <div class="input-group">
+            <label>Amount (₹)</label>
+            <input type="number" id="amount" />
+        </div>
+
+        <div class="input-group">
+            <label>Expected Value (₹)</label>
+            <input type="number" id="expected" />
+        </div>
+
+        <div class="input-group">
+            <label>Years</label>
+            <input type="number" id="years" />
+        </div>
+
+        <div class="input-group">
+            <label>Risk</label>
+            <select id="risk">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+            </select>
+        </div>
+
+        <button id="suggestBtn">Get Suggestions</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

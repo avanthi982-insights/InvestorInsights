@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 20px 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    background: #0066ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #004de3;
+}
+
+#autocomplete-list {
+    list-style: none;
+    padding: 0;
+    border: 1px solid #ccc;
+    background: #fff;
+    position: absolute;
+    width: calc(100% - 40px);
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+#autocomplete-list li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+#autocomplete-list li:hover {
+    background: #e8f0ff;
+}
+
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eef4ff;
+    border-left: 5px solid #4477ff;
+}
+
+.stock-card {
+    padding: 8px;
+    border: 1px solid #e6eef8;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    background: #fff;
+}
